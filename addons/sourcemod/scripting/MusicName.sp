@@ -10,7 +10,7 @@ public Plugin myinfo =
     name = "Music Names",
     author = "koen, .Rushaway",
     description = "Display the name of music in chat",
-    version = "1.4.0",
+    version = "1.4.1",
 };
 
 // Shortest wait before checking the playing position again (timers tick every 0.1 s)
